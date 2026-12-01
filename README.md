@@ -47,12 +47,12 @@ Total: **4,360** lines of code across **19** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 1 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 1 | 0 | 2 | 2 | 1 |
-| 90d | 2026-09-01 | 0 | 1 | 0 | 2 | 2 | 1 |
-| last180d | 2026-06-03 | 0 | 1 | 0 | 2 | 2 | 1 |
-| 360d | 2025-12-05 | 0 | 1 | 0 | 2 | 2 | 3 |
-| last720d | 2024-12-10 | 0 | 2 | 0 | 3 | 2 | 3 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 1 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 1 | 0 | 2 | 2 | 1 |
+| 90d | 2026-09-02 | 0 | 1 | 0 | 2 | 2 | 1 |
+| last180d | 2026-06-04 | 0 | 1 | 0 | 2 | 2 | 1 |
+| 360d | 2025-12-06 | 0 | 1 | 0 | 2 | 2 | 3 |
+| last720d | 2024-12-11 | 0 | 2 | 0 | 3 | 2 | 3 |
 
 ## Release assets
 
@@ -63,17 +63,6 @@ Total: **4,360** lines of code across **19** files in the top 5 languages.
 | [tere-1.6.0-x86_64-unknown-linux-gnu.zip](https://github.com/mgunyho/tere/releases/download/v1.6.0/tere-1.6.0-x86_64-unknown-linux-gnu.zip) | 1.2 MiB | `native/linux/x64/glibc` |
 | [tere-1.6.0-x86_64-unknown-linux-musl.zip](https://github.com/mgunyho/tere/releases/download/v1.6.0/tere-1.6.0-x86_64-unknown-linux-musl.zip) | 1.2 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **18** distros on [repology.org](https://repology.org/project/tere). **16** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.6.0` | ✅ latest |
-| Homebrew | `1.6.0` | ✅ latest |
-| Nix unstable | `1.6.0` | ✅ latest |
-| Alpine edge | `1.6.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for tere lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tere` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +72,4 @@ Install metadata for tere lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:16:10Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:26:00Z._
