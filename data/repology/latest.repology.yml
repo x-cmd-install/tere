@@ -1,3 +1,43 @@
+- repo: homebrew
+  srcname: tere
+  visiblename: tere
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Terminal file explorer
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: tere
+  binname: tere
+  visiblename: tere
+  version: 1.6.0
+  origversion: 1.6.0-2
+  status: newest
+  summary: A terminal file explorer
+  licenses:
+    - custom:EUPL
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: tere
+  binname: tere
+  visiblename: tere
+  version: 1.6.0
+  origversion: 1.6.0-2
+  status: newest
+  summary: A terminal file explorer
+  licenses:
+    - custom:EUPL
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: tere
+  binname: tere
+  visiblename: tere
+  version: 1.6.0
+  origversion: 1.6.0-2
+  status: newest
+  summary: A terminal file explorer
+  licenses:
+    - custom:EUPL
 - repo: alpine_edge
   subrepo: testing
   srcname: tere
@@ -54,46 +94,6 @@
   origversion: null
   status: newest
   summary: Terminal file explorer
-- repo: homebrew
-  srcname: tere
-  visiblename: tere
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Terminal file explorer
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: tere
-  binname: tere
-  visiblename: tere
-  version: 1.6.0
-  origversion: 1.6.0-2
-  status: newest
-  summary: A terminal file explorer
-  licenses:
-    - custom:EUPL
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: tere
-  binname: tere
-  visiblename: tere
-  version: 1.6.0
-  origversion: 1.6.0-2
-  status: newest
-  summary: A terminal file explorer
-  licenses:
-    - custom:EUPL
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: tere
-  binname: tere
-  visiblename: tere
-  version: 1.6.0
-  origversion: 1.6.0-2
-  status: newest
-  summary: A terminal file explorer
-  licenses:
-    - custom:EUPL
 - repo: nix_stable_24_05
   srcname: tere
   visiblename: tere
@@ -149,6 +149,17 @@
     - producermatt42@gmail.com
   licenses:
     - EUPL-1.2
+- repo: nix_stable_26_11
+  srcname: tere
+  visiblename: tere
+  version: 1.6.0
+  origversion: null
+  status: newest
+  summary: Faster alternative to cd + ls
+  maintainers:
+    - producermatt42@gmail.com
+  licenses:
+    - EUPL-1.2
 - repo: nix_unstable
   srcname: tere
   visiblename: tere
@@ -160,17 +171,6 @@
     - producermatt42@gmail.com
   licenses:
     - EUPL-1.2
-- repo: parabola
-  subrepo: extra
-  srcname: tere
-  binname: tere
-  visiblename: tere
-  version: 1.6.0
-  origversion: 1.6.0-2
-  status: newest
-  summary: A terminal file explorer
-  licenses:
-    - custom:EUPL
 - repo: scoop
   subrepo: main
   binname: tere
