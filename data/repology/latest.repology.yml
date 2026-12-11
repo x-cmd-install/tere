@@ -1,43 +1,3 @@
-- repo: homebrew
-  srcname: tere
-  visiblename: tere
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Terminal file explorer
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: tere
-  binname: tere
-  visiblename: tere
-  version: 1.6.0
-  origversion: 1.6.0-2
-  status: newest
-  summary: A terminal file explorer
-  licenses:
-    - custom:EUPL
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: tere
-  binname: tere
-  visiblename: tere
-  version: 1.6.0
-  origversion: 1.6.0-2
-  status: newest
-  summary: A terminal file explorer
-  licenses:
-    - custom:EUPL
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: tere
-  binname: tere
-  visiblename: tere
-  version: 1.6.0
-  origversion: 1.6.0-2
-  status: newest
-  summary: A terminal file explorer
-  licenses:
-    - custom:EUPL
 - repo: alpine_edge
   subrepo: testing
   srcname: tere
@@ -94,6 +54,46 @@
   origversion: null
   status: newest
   summary: Terminal file explorer
+- repo: homebrew
+  srcname: tere
+  visiblename: tere
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Terminal file explorer
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: tere
+  binname: tere
+  visiblename: tere
+  version: 1.6.0
+  origversion: 1.6.0-2
+  status: newest
+  summary: A terminal file explorer
+  licenses:
+    - custom:EUPL
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: tere
+  binname: tere
+  visiblename: tere
+  version: 1.6.0
+  origversion: 1.6.0-2
+  status: newest
+  summary: A terminal file explorer
+  licenses:
+    - custom:EUPL
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: tere
+  binname: tere
+  visiblename: tere
+  version: 1.6.0
+  origversion: 1.6.0-2
+  status: newest
+  summary: A terminal file explorer
+  licenses:
+    - custom:EUPL
 - repo: nix_stable_24_05
   srcname: tere
   visiblename: tere
